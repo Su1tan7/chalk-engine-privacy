@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Chalk Engine: About and Privacy Policy</title>
+<title>Chalk Engine: About, Privacy Policy and Terms of Use</title>
 <style>
   body { margin: 0; background: #16201b; color: #f2efe6; font: 17px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
   main { max-width: 720px; margin: 0 auto; padding: 48px 20px 64px; }
@@ -13,14 +13,25 @@
   ul { padding-left: 22px; margin: 0 0 12px; }
   a { color: #7cc4f0; }
   .muted { color: #b9b7ac; font-size: 15px; }
+  nav { display: flex; flex-wrap: wrap; gap: 8px 22px; margin: 14px 0 6px; padding: 12px 0; border-top: 1px solid #33423a; border-bottom: 1px solid #33423a; }
+  nav a { font-weight: 600; }
+  .api { margin: 18px 0 0; padding: 14px 16px; background: #1d2a23; border-radius: 10px; }
+  h2.big { font-size: 24px; margin-top: 52px; color: #f2efe6; }
 </style>
 </head>
 <body>
 <main>
-  <h1>Chalk Engine: About and Privacy Policy</h1>
-  <p class="muted">Last updated: 30 November 2026</p>
+  <h1>Chalk Engine</h1>
+  <p class="muted">A private, internal tool for the owner's own two YouTube channels. Last updated: 30 November 2026</p>
+  <nav aria-label="On this page">
+    <a href="#about">About</a>
+    <a href="#privacy">Privacy Policy</a>
+    <a href="#terms">Terms of Use</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <p class="api">Chalk Engine uses YouTube API Services. See the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 
-  <h2>About</h2>
+  <h2 class="big" id="about">About</h2>
   <p>Chalk Engine is a private, internal tool. It is used by one person, its owner, and it is not offered to the public. It has no other users.</p>
   <p>It does two things with YouTube:</p>
   <ul>
@@ -28,6 +39,7 @@
     <li>It reads the statistics of those two channels and of their own videos.</li>
   </ul>
 
+  <h2 class="big" id="privacy">Privacy Policy</h2>
   <h2>Use of YouTube API Services</h2>
   <p>Chalk Engine uses YouTube API Services. By using it, the owner agrees to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Google's handling of data is described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 
@@ -52,8 +64,18 @@
   <h2>Revoking access</h2>
   <p>The tool's access to a Google account can be removed at any time at <a href="https://myaccount.google.com/permissions">https://myaccount.google.com/permissions</a>. After that, the stored tokens stop working.</p>
 
-  <h2>Contact</h2>
-  <p>Questions about this policy: <a href="mailto:sabboura.fc@gmail.com">sabboura.fc@gmail.com</a></p>
+  <h2 class="big" id="terms">Terms of Use</h2>
+  <p>Chalk Engine is a private tool for its owner only. It is not a public service, and no one else is given access to it.</p>
+  <ul>
+    <li>The tool is used only to upload the owner's own original videos to the owner's own two channels and to read those channels' statistics.</li>
+    <li>Using the tool means agreeing to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. All use follows the YouTube API Services Terms of Service and Developer Policies.</li>
+    <li>The tool is never used to collect other people's data, to change views, likes or comments, or to download or re-publish YouTube content.</li>
+    <li>Every video is approved by the owner before it is uploaded.</li>
+    <li>The tool is provided as it is, with no warranty, and may be changed or shut down at any time.</li>
+  </ul>
+
+  <h2 class="big" id="contact">Contact</h2>
+  <p>Questions about this page: <a href="mailto:sabboura.fc@gmail.com">sabboura.fc@gmail.com</a></p>
 </main>
 </body>
 </html>
